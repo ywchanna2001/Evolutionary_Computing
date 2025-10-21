@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- You can change the group and artifact IDs, but the rest should be the same. -->
+    <groupId>com.optimizer</groupId>
+    <artifactId>SpaceOptimization</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <!-- This section tells Java which version to use. Version 11 or higher is good. -->
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <!-- This is the most important section. -->
+    <dependencies>
+        <dependency>
+            <groupId>io.jenetics</groupId>
+            <artifactId>jenetics</artifactId>
+            <version>7.1.0</version>
+        </dependency>
+    </dependencies>
+
+</project>
